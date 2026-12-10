@@ -10,7 +10,6 @@ body {
     color: #222;
 }
 
-/* 1. DESKTOP MENU */
 .desktop-nav {
     display: flex;
     gap: 20px;
@@ -30,7 +29,6 @@ body {
     color: #fff;
 }
 
-/* 2. MOBILE MENU (skryté na PC) */
 .mobile-nav {
     display: none;
     margin-bottom: 20px;
@@ -57,7 +55,6 @@ body {
     color: #fff;
 }
 
-/* PŘEPNUTÍ NA MOBIL */
 @media (max-width: 768px) {
     .desktop-nav {
         display: none;
