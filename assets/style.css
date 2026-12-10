@@ -1,0 +1,81 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 15px;
+    color: #222;
+}
+
+/* 1. DESKTOP MENU */
+.desktop-nav {
+    display: flex;
+    gap: 20px;
+    border-bottom: 1px solid #333;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.desktop-nav a {
+    text-decoration: none;
+    color: #222;
+    padding: 6px 12px;
+}
+
+.desktop-nav a:hover {
+    background-color: #222;
+    color: #fff;
+}
+
+/* 2. MOBILE MENU (skryté na PC) */
+.mobile-nav {
+    display: none;
+    margin-bottom: 20px;
+}
+
+.mobile-nav summary {
+    font-weight: bold;
+    font-size: 1.1rem;
+    cursor: pointer;
+    padding: 5px 0;
+    user-select: none;
+}
+
+.mobile-nav a {
+    display: block;
+    text-decoration: none;
+    color: #222;
+    padding: 8px 4px;
+    border-bottom: 1px solid #222;
+}
+
+.mobile-nav a:hover {
+    background-color: #222;
+    color: #fff;
+}
+
+/* PŘEPNUTÍ NA MOBIL */
+@media (max-width: 768px) {
+    .desktop-nav {
+        display: none;
+    }
+
+    .mobile-nav {
+        display: block;
+    }
+
+
+}
+
+h1 {
+    margin: 15px 0 10px 0;
+}
+
+p {
+    line-height: 1.5;
+    margin-bottom: 20px;
+    color: #555;
+}
